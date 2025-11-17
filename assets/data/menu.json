@@ -1,0 +1,15 @@
+﻿{
+  "categories": [
+    { "id": "c1", "title": "Starters", "image": "assets/images/starters.png" },
+    { "id": "c2", "title": "Main Course", "image": "assets/images/main_course.png" },
+    { "id": "c3", "title": "Desserts", "image": "assets/images/desserts.png" },
+    { "id": "c4", "title": "Beverages", "image": "assets/images/beverages.png" }
+  ],
+  "items": [
+    { "id": "i1", "categoryId": "c1", "title": "Garlic Bread", "description": "Toasted garlic bread", "price": 3.5, "image": "assets/images/garlic_bread.png" },
+    { "id": "i2", "categoryId": "c2", "title": "Margherita Pizza", "description": "Classic pizza with tomato & cheese", "price": 8.5, "image": "assets/images/pizza.png" },
+    { "id": "i3", "categoryId": "c1", "title": "French Fries", "description": "Crispy fries", "price": 2.5, "image": "assets/images/fries.png" },
+    { "id": "i4", "categoryId": "c3", "title": "Chocolate Mousse", "description": "Rich chocolate mousse", "price": 4.0, "image": "assets/images/mousse.png" },
+    { "id": "i5", "categoryId": "c4", "title": "Lemonade", "description": "Fresh lemonade", "price": 2.0, "image": "assets/images/lemonade.png" }
+  ]
+}
